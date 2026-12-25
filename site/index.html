@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AirGuard: gerçek zamanlı hava savunma ve strateji oyunu</title>
+<meta name="description" content="161 ülkeden birini seç, hava sahanı canlı harita üzerinde koru, krizleri yönet ve hava kuvvetlerini büyüt. Tarayıcıda çalışır, 4 kişiye kadar çok oyunculu.">
+<meta name="theme-color" content="#04090e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AirGuard: gerçek zamanlı hava savunma ve strateji oyunu">
+<meta property="og:description" content="161 ülkeden birini seç, hava sahanı canlı harita üzerinde koru, krizleri yönet ve hava kuvvetlerini büyüt. Tarayıcıda çalışır, 4 kişiye kadar çok oyunculu.">
+<meta property="og:url" content="%BASE%/">
+<meta property="og:image" content="%BASE%/img/kapak-tr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="%BASE%/">
+<link rel="alternate" hreflang="tr" href="%BASE%/">
+<link rel="alternate" hreflang="en" href="%BASE%/en/">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <span class="brand"><img src="img/logo.svg" alt="" width="34" height="34">AIRGUARD</span>
+  <nav aria-label="Dil"><a href="en/" hreflang="en" lang="en">English</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="intro">
+      <h1>161 ülke.<br>Bir gökyüzü.</h1>
+      <div>
+        <p class="lead">AirGuard, tarayıcıda çalışan gerçek zamanlı bir hava savunma ve strateji oyunu. Ülkeni seç, hava sahanı koru, krizleri yönet, hava kuvvetlerini büyüt.</p>
+        <p class="links"><a class="btn" href="%REPO%">GitHub’da incele</a><a class="more" href="%REPO%/releases">Sürüm notları</a></p>
+      </div>
+    </div>
+    <img class="screen" src="img/harita.webp" width="1600" height="757" alt="Hava devriyeleri, radar kapsaması ve görevdeki AWACS ile taktik harita">
+  </section>
+  <dl class="nums">
+    <div><dt>ülke</dt><dd>161</dd></div>
+    <div><dt>hava üssü</dt><dd>460</dd></div>
+    <div><dt>yer radarı</dt><dd>405</dd></div>
+    <div><dt>uçak gemisi</dt><dd>28</dd></div>
+    <div><dt>uçak ve İHA</dt><dd>155</dd></div>
+    <div><dt>mühimmat</dt><dd>90</dd></div>
+  </dl>
+  <section class="row">
+    <div class="txt"><h2>Aynı haritada dört komutan</h2><p>Lobiye listeden ya da altı haneli kodla katıl, ülkeni seç, canlı oyna. Herkes kendi bütçesini, uçaklarını ve diplomasisini yönetir; sohbet hem lobide hem oyunda açık. Harekât kaydedilir ve sonra kaldığı yerden sürer.</p></div>
+    <img src="img/cokoyunculu.webp" width="937" height="696" alt="Oyun içi sohbet paneli açık, üç oyunculu bir harekât" loading="lazy">
+  </section>
+  <section class="row">
+    <div class="txt"><h2>Her kriz savaşla bitmez</h2><p>Görüşme yap, müttefiklerinden mali destek, mühimmat veya filo iste, kendi ittifakını kur. Görüşmeler tıkanırsa savaşın bedelini de sen yönetirsin: yorgunluk, bütçe ve kayıplar.</p></div>
+    <img src="img/diplomasi.webp" width="1102" height="824" alt="Müttefik ülkeleri listeleyen diplomasi merkezi" loading="lazy">
+  </section>
+  <section class="row">
+    <div class="txt"><h2>Büyük harekâtlar tek ekrandan</h2><p>Tanker destekli taarruz paketleri gönder, filoları ve mühimmatı üsler arasında taşı, ileri harekât üsleri kur. Bölge komutanları ve lojistik ağı rutin işleri senin yerine yürütür.</p></div>
+    <img src="img/harekat.webp" width="962" height="820" alt="Üsler arasında uçak ve mühimmat transferi" loading="lazy">
+  </section>
+  <section class="row">
+    <div class="txt"><h2>Kendi uçağını geliştir</h2><p>İHA, savaş uçağı, mühimmat ve radar için Ar-Ge programı başlat. Bütçene göre ekonomik, standart ya da ileri teknoloji seç; çıkan ürüne adını sen ver ve seri üretime geçir.</p></div>
+    <img src="img/arge.webp" width="962" height="862" alt="İHA ve savaş uçağı Ar-Ge programları" loading="lazy">
+  </section>
+  <section class="tech">
+    <h2>Nasıl çalışıyor</h2>
+    <div><p>Simülasyon tarayıcıda saf JavaScript ile yürür, harita HTML5 Canvas ile çizilir. Hesaplar, kayıtlar ve çok oyunculu mod PHP ve MySQL kullanır. Tek oyunculu mod sunucu bağlantısı olmadan da oynanabilir.</p><p>Oynamak için masaüstü tarayıcı gerekir. Oyunun arayüzü Türkçedir. Kaynak kodu herkese açık değildir.</p></div>
+  </section>
+</main>
+<footer>
+  <p>Müzikler: Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), <a href="https://creativecommons.org/licenses/by/4.0/deed.tr">CC BY 4.0</a>. AirGuard bir kurgu eseridir; hiçbir devlet, silahlı kuvvet veya üretici ile bağlantısı yoktur.</p>
+  <p>© 2026 AirGuard. Tüm hakları saklıdır.</p>
+</footer>
+</body>
+</html>
